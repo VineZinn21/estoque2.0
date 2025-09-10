@@ -1,0 +1,2 @@
+git add temp.txt
+git commit -m "Adiciona arquivo temporário para forçar o push"

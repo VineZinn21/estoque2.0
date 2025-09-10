@@ -1,0 +1,25 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6;
+}
+.form-input {
+    @apply w-full p-2.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300;
+}
+th, td {
+    @apply px-4 py-2 text-left;
+}
+.modal-container {
+    @apply fixed inset-0 flex items-center justify-center z-50 bg-gray-900 bg-opacity-50 transition-opacity duration-300;
+}
+.modal-content {
+    @apply bg-white p-6 rounded-lg shadow-xl max-w-sm w-full;
+}
+.modal-button {
+    @apply px-4 py-2 rounded-lg transition-colors;
+}
+.modal-button.cancel {
+    @apply text-gray-700 bg-gray-200 hover:bg-gray-300;
+}
+.modal-button.confirm {
+    @apply text-white bg-red-600 hover:bg-red-700;
+}
